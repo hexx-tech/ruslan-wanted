@@ -19,23 +19,6 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-<audio id="bgMusic" loop>
-    <source src="music2.mp3" type="audio/mpeg">
-</audio>
-
-<button onclick="toggleMusic()">🎵 Включить музыку</button>
-
-<script>
-    const music = document.getElementById("bgMusic");
-
-    function toggleMusic() {
-        if (music.paused) {
-            music.play();
-        } else {
-            music.pause();
-        }
-    }
-</script>
 
 }
 .poster {
@@ -227,3 +210,6 @@ button:hover {
   <li>Подозревается в сказимабзабза. Следствие зашло в тупик.</li>
   <li>Слишком странно двигал руками и ногами лол.</li>
 </ul>
+  <audio autoplay loop>
+    <source src="music2.mp3" type="audio/mpeg">
+</audio>
